@@ -20,10 +20,10 @@ A clone of the Refactory Academy landing page built with HTML and CSS.
 - Pixel-perfect clone of the original Refactory Academy landing page
 
 ## Live Demo
-[View Live Site](https://yourusername.github.io/refactory-clone/)
+[View Live Site](https://jolie2000.github.io/refactory-clone/)
 
-## Author
-Nabatanzi Gorret - Web Development Student
+## Author 
+Uwase Jolie - Web Development Student
 
 ## Notes
 - All navigation and button links point to actual Refactory Academy pages.
