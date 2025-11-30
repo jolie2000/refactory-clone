@@ -1,70 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Refactory Academy</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refactory Academy Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-  <!-- NAVIGATION -->
-  <header class="site-header">
-    <div class="container header-inner">
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar"><div class="logo">
+    <a href="https://Refactory.academy">
+        <img width="200" height="50"src="images/download.png" alt="Refactory Academy Logo">
+    </a>
+</div>
 
-      <!-- LOGO NOW LINKS TO https://refactory.academy/ -->
-      <a href="https://refactory.academy/" class="logo">
-        <img src="images/download.png" alt="Refactory Logo">
-      </a>
-
-      <nav class="main-nav">
-        <ul>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="programs.html">Programs</a></li>
-          <li><a href="career.html">Career Support</a></li>
-          <li><a href="contact.html">Contact</a></li>
+        
+        <ul class="nav-links">
+            <li><a href="https://refactory.academy/#about" target="_blank">About Us <i class="fa fa-caret-down"></i></a></li>
+            <li><a href="https://refactory.academy/#courses" target="_blank">Courses <i class="fa fa-caret-down"></i></a></li>
+            <li><a href="https://refactory.academy/financial-aid" target="_blank">Financial Aid <i class="fa fa-caret-down"></i></a></li>
+            <li><a href="https://refactory.academy/tech-talent" target="_blank">Tech Talent</a></li>
+            <li><a href="https://refactory.academy/partnerships" target="_blank">Partnerships</a></li>
+            <li><a href="https://refactory.academy/stories" target="_blank">Stories</a></li>
+            <li><a href="https://refactory.academy/contact" target="_blank">Contact</a></li>
+            <li><a href="https://refactory.academy/faqs" target="_blank">FAQs</a></li>
         </ul>
-      </nav>
+        <a href="https://refactory.academy/search" target="_blank" class="search-btn"><i class="fa fa-search"></i></a>
+    </nav>
+</header>
 
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Transforming Africa's Tech Talent for the Future</h1>
+        <p>Tech programs by and for the Tech Industry</p>
+        <div class="hero-buttons">
+            <a href="https://refactory.academy/partnerships" target="_blank" class="btn btn-purple">Partner with us <i class="fa fa-arrow-right"></i></a>
+            <a href="https://refactory.academy/programs" target="_blank" class="btn btn-yellow">Explore Programs <i class="fa fa-arrow-right"></i></a>
+            <a href="https://refactory.academy/hire-talent" target="_blank" class="btn btn-white">Hire Talent <i class="fa fa-arrow-right"></i></a>
+        </div>
     </div>
-  </header>
+</section>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="hero-overlay"></div>
-
-    <div class="hero-content container">
-      <h1>Transforming Africa's Tech Talent for the Future</h1>
-      <p class="subhead">Tech programs by and for the Tech Industry</p>
-
-      <div class="hero-actions">
-        <a href="#" class="btn primary">Explore Programs</a>
-        <a href="#" class="btn secondary">Partner With Us</a>
-        <a href="#" class="btn secondary">Hire talent</a>
-      </div>
+<!-- ABOUT REFACTORY -->
+<section id="about" class="about">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>Refactory Academy</h2>
+            <h3>Empowering Uganda's Next Generation of Tech Talent</h3>
+            <p>Refactory is a software-skilling academy that transforms aspiring developers into job-ready professionals. Our programs are industry-driven and hands-on, ensuring students acquire the skills demanded by employers.</p>
+            <p>Refactory Academy is revolutionizing tech education in Uganda by combining mentorship, project-based learning, and industry partnerships to create a new generation of tech talent.</p>
+            <a href="https://refactory.academy/learn-more" target="_blank" class="btn btn-yellow">Learn more <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="about-image">
+            <img src="images/about.jpg" alt="Refactory Students">
+        </div>
     </div>
-  </section>
+</section>
 
-  <!-- FIRST CONTENT BLOCK AFTER HERO -->
-  <section class="intro container">
-    <h2>Refactory Academy</h2>
-    <p class="intro-sub">
-      Empowering Uganda's Next Generation of Tech Talent
-    </p>
+<!-- FEATURED COURSES -->
+<section id="courses" class="courses">
+    <div class="section-header">
+        <h3>Start Your Dream Career!</h3>
+        <h2>Explore Featured Courses</h2>
+    </div>
+    <div class="courses-grid">
+        <div class="course-card">
+            <img src="images/foundational.jpg" alt="Foundational Courses">
+            <h3>Foundational Courses</h3>
+            <p>These courses build the essential knowledge and skills required to kickstart a career in tech.</p>
+            <a href="https://refactory.academy/foundational-courses" target="_blank" class="btn btn-yellow">Learn more <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="course-card">
+            <img src="images/apprenticeship.jpg" alt="Apprenticeship Course">
+            <h3>Apprenticeship Course</h3>
+            <p>Designed to provide aspiring software developers with hands-on industry experience.</p>
+            <a href="https://refactory.academy/apprenticeship" target="_blank" class="btn btn-yellow">Learn more <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="course-card">
+            <img src="images/advanced.jpg" alt="Advanced Courses">
+            <h3>Advanced Courses</h3>
+            <p>Go beyond the basics to develop mastery in advanced software development topics.</p>
+            <a href="https://refactory.academy/advanced-courses" target="_blank" class="btn btn-yellow">Learn more <i class="fa fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
 
-    <p>
-      Refactory is a software-skilling academy addressing the need to produce
-      skilled software developers in Uganda today. We are training a new generation
-      of software developer talent and experts responsive to the needs of the ecosystem.
-    </p>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- About Column -->
+        <div class="footer-col">
+            <img width="50" height="20" src="images/download.png" alt="Refactory Logo" class="footer-logo">
+            <p>Refactory is a Tech skilling Academy that empowers Africa's next generation of developers.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/refactoryacademy" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/refactoryacademy" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/refactoryacademy" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/refactoryacademy" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com/@refactoryacademy" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
 
-    <p>
-      Refactory Academy is revolutionizing the tech industry in Uganda by blending
-      essential in-demand tech skills with the soft skills needed by the industry.
-    </p>
+        <!-- Resources Column -->
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="https://refactory.academy/stories" target="_blank">Stories</a></li>
+                <li><a href="https://refactory.academy/careers" target="_blank">Careers</a></li>
+                <li><a href="https://refactory.academy/faqs" target="_blank">FAQs</a></li>
+                <li><a href="https://refactory.academy/testimonials" target="_blank">Testimonials</a></li>
+                <li><a href="https://refactory.academy/privacy-policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
 
-    <a href="#" class="btn primary">Learn More</a>
-  </section>
+        <!-- Get in Touch Column -->
+        <div class="footer-col">
+            <h3>Get in touch</h3>
+            <p><i class="fas fa-phone"></i> +256 (0) 393254046</p>
+            <p><i class="fab fa-whatsapp"></i> +256 (0) 759243109</p>
+            <p><i class="fas fa-envelope"></i> partnerships@refactory.academy</p>
+            <p><i class="fas fa-envelope"></i> study@refactory.academy</p>
+        </div>
+
+        <!-- Visit Us Column -->
+        <div class="footer-col">
+            <h3>Visit us</h3>
+            <p>Refactory Academy, 2nd Floor, Clarke International University, Kawagga Close off Kalungi Road, Muyenga</p>
+            <a href="https://goo.gl/maps/yourlocation" target="_blank">Location</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Refactory. All Rights Reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>
